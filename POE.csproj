@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{6AA5C50F-37CD-4128-B84C-D77E17FA0D67}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>POE</RootNamespace>
+    <AssemblyName>POE</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ClaimTracking.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ClaimTracking.Designer.cs">
+      <DependentUpon>ClaimTracking.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ContractDetails.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ContractDetails.Designer.cs">
+      <DependentUpon>ContractDetails.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ClaimApproval.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ClaimApproval.Designer.cs">
+      <DependentUpon>ClaimApproval.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Homepage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Homepage.Designer.cs">
+      <DependentUpon>Homepage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Claim.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Claim.Designer.cs">
+      <DependentUpon>Claim.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Lecturer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Lecturer.Designer.cs">
+      <DependentUpon>Lecturer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="ProgramCoordinator.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ProgramCoordinator.Designer.cs">
+      <DependentUpon>ProgramCoordinator.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ProgrammeManager.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ProgrammeManager.Designer.cs">
+      <DependentUpon>ProgrammeManager.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="ClaimTracking.resx">
+      <DependentUpon>ClaimTracking.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ContractDetails.resx">
+      <DependentUpon>ContractDetails.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ClaimApproval.resx">
+      <DependentUpon>ClaimApproval.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Homepage.resx">
+      <DependentUpon>Homepage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Claim.resx">
+      <DependentUpon>Claim.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Lecturer.resx">
+      <DependentUpon>Lecturer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProgramCoordinator.resx">
+      <DependentUpon>ProgramCoordinator.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProgrammeManager.resx">
+      <DependentUpon>ProgrammeManager.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\claim2.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\claims-F.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Claim_Tracking_Dashboard.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Claim_Tracking_Dashboard1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\claim form.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\claim form1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Claim-Button-HR-7-6-17.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Claim-Button-HR-7-6-171.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\14252153.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\claim-accepted.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Why-Was-My-Insurance-Claim-Denied-Eberst.jpg" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
